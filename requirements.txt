@@ -1,4 +1,4 @@
-pandas==2.0.3
 pyodbc==5.2.0
 python-dotenv==1.1.1
 streamlit==1.49.1
+
