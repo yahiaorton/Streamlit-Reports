@@ -36,12 +36,12 @@ militaryTab, custodiesTab = st.tabs(["Military", "Custodies"])
 with militaryTab:
     st.title("Military Status Report")
     st.write("Filter employees by Company ID and/or Employee IDs.")
-    militaryBtn = st.button("Generate Military Report"):
+    militaryBtn = st.button("Generate Military Report")
 
 with custodiesTab:
     st.title("Custodies Data Report")
     st.write("Filter custodies by Company ID and/or Employee IDs.")
-    custodiesBtn = st.button("Generate Custodies Report"):
+    custodiesBtn = st.button("Generate Custodies Report")
 
 st.sidebar.header("Filters")
 company_id = st.sidebar.text_input("Company ID", value="1")
@@ -150,4 +150,5 @@ try:
     conn.close()
 except Exception as e:
     print("Connection failed:", e)
+
 
